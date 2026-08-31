@@ -67,10 +67,10 @@ Cell 取值：字符串（`=` 开头即公式）/ 数字 / 布尔 / `null`（空
 
 ## 安装
 
-agpkg manifest（AginxOS）：
+agpkg manifest（AginxOS，2026-08-31 实测 sha256）：
 
 ```
-xlsx  https://github.com/yinnho/xlsx/releases/download/v0.1.0/xlsx-v0.1.0-aarch64-unknown-linux-musl  <sha256>
+xlsx  https://github.com/yinnho/xlsx/releases/download/v0.1.0/xlsx-aarch64-unknown-linux-musl 78a6bf454b453a68880d00ea860d0725fa2cf137dedb62a4526a1580fc1f083f
 ```
 
 或 `cargo install xlsx-cli`。tag push 自动四目标发版（musl 走
