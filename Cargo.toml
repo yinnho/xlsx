@@ -1,0 +1,27 @@
+[package]
+name = "xlsx-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Spreadsheet authoring/reading CLI for agents — JSON spec in, xlsx out"
+license = "MIT"
+repository = "https://github.com/yinnho/xlsx"
+keywords = ["xlsx", "spreadsheet", "excel", "cli", "agent"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "xlsx"
+path = "src/main.rs"
+
+[dependencies]
+rust_xlsxwriter = "0.99"
+calamine = { version = "0.36", features = ["dates"] }
+# calamine 的 chrono 关 default features——开 alloc 供 NaiveDateTime::to_string
+chrono = { version = "0.4", default-features = false, features = ["alloc"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+csv = "1.4"
+
+[dev-dependencies]
+tempfile = "3"
